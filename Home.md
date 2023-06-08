@@ -35,9 +35,9 @@ Welcome to the BBCAR project wiki! Here, I document the most up-to-date workflow
 # Workflow 
 
 1. Process data
-    * Process mutations 
-    * Process copy number variations
-    * Process clinical 
-2. Create data summary
+    * [Process mutations](https://github.com/sayadennis/bbcar/wiki/Process-mutations)
+    * [Process copy number variations](https://github.com/sayadennis/bbcar/wiki/Process-copy-number-variations)
+    * [Process clinical](https://github.com/sayadennis/bbcar/wiki/Process-clinical)
+2. [Create data summary](https://github.com/sayadennis/bbcar/wiki/Create-data-summary)
 3. Statistical characterization of features 
-4. Predict breast cancer risk 
+4. [Predict breast cancer risk](https://github.com/sayadennis/bbcar/wiki/Predict-breast-cancer-risk)
